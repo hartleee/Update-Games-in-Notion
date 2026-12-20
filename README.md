@@ -4,8 +4,10 @@ Fill a Notion games database from **IGDB** (cover, platforms, genres, developer,
 **HowLongToBeat** (hours to complete) and **Steam** (review counts), while keeping your own columns
 (priority, ratings, who plays it, ...) for sorting and filtering.
 
+Also check out [this project](https://github.com/RedSkiesReaperr/notion-igdb-autocomplete) which does something similar and is written in Go (and where I looked initially before deciding to build this version). 
+
 ## AI Disclosure
-This project was developed with assistance from AI coding tools: Anthropic's Claude (Sonnet 5.5) and OpenAI's ChatGPT. 
+This project was developed with assistance from AI coding tools: Anthropic's Claude and OpenAI's ChatGPT. They were used to write and refactor code, write tests, and draft documentation. I defined the requirements, reviewed the changes, and ran the code against my own Notion database.
 
 ## Setup
 
