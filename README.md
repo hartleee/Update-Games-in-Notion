@@ -4,6 +4,9 @@ Fill a Notion games database from **IGDB** (cover, platforms, genres, developer,
 **HowLongToBeat** (hours to complete) and **Steam** (review counts), while keeping your own columns
 (priority, ratings, who plays it, ...) for sorting and filtering.
 
+## AI Disclosure
+This project was developed with assistance from AI coding tools: Anthropic's Claude (Sonnet 5.5) and OpenAI's ChatGPT. 
+
 ## Setup
 
 ```
